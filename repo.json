@@ -1,0 +1,235 @@
+{
+    "count": 24,
+    "plugins": [
+        {
+            "author": "magicdmer",
+            "description": "查询steam游戏信息",
+            "id": "7553B325DA77482AA054F570A3638C93",
+            "name": "游戏小助手",
+            "type": "e",
+            "version": "1.0.1",
+            "min_require": "1.9.5",
+            "timestamp": 1689776948
+        },
+        {
+            "author": "panda",
+            "description": "调用everything查找文件，依赖1.9.6之后版本",
+            "id": "490CC5417664451584C16889CFEBCCFC",
+            "name": "EverythingForPython",
+            "type": "python",
+            "version": "1.0.3",
+            "min_require": "1.9.6",
+            "timestamp": 1667112247
+        },
+		{
+            "author": "magicdmer",
+            "description": "查询城市天气，支持中英文输入",
+            "id": "b21a07988beb11e89b2ce4a47160ab6b",
+            "name": "Mine Weather",
+            "type": "python",
+            "version": "1.2.1", 
+            "timestamp": 1664701242
+        },
+        {
+            "author": "magicdmer",
+            "description": "查询豆瓣影视书籍信息",
+            "id": "66F1BAE818094EE299FECD5C748C17DC",
+            "name": "豆瓣搜索",
+            "type": "python",
+            "version": "1.0.0", 
+            "timestamp": 1664467275
+        },
+        {
+            "author": "magicdmer",
+            "description": "数字转中文大小写",
+            "id": "EA8CF21A69334143B575E86052376E69",
+            "name": "数字转中文",
+            "type": "python",
+            "version": "1.0.0", 
+            "platforms": ["win32", "linux"],
+            "timestamp": 1664207355
+        },
+        {
+            "author": "magicdmer",
+            "description": "查找收听qq免费音乐，需要1.9.5之后版本",
+            "id": "95AA1746CC8F42BD964BC79FAE4509AB",
+            "name": "随心听",
+            "type": "e",
+            "version": "1.1.3", 
+            "update": "更新了一下接口，网易和酷我",
+            "min_require": "1.9.5",
+            "timestamp": 1682774538
+        },
+        {
+            "author": "magicdmer",
+            "description": "百度百科图文查询，需要1.9.5之后版本",
+            "id": "5517141062F340B2B7C03F00662A3187",
+            "name": "百度百科",
+            "type": "e",
+            "version": "1.1.1", 
+            "update": "补上夸克百科接口",
+            "min_require": "1.9.5",
+            "timestamp": 1688479021
+        },
+        {
+            "author": "magicdmer",
+            "description": "批量按规则重命名，需要1.9.4版本",
+            "id": "0714B780A2C74CAC97EDEB6A516E2DA6",
+            "name": "高级重命名",
+            "type": "python",
+            "version": "1.0.1", 
+            "min_require": "1.9.4",
+            "timestamp": 1788081005
+        },
+        {
+            "author": "magicdmer",
+            "description": "选择分类，点击回车后会随机一张对应分类的壁纸",
+            "id": "915AA0B2132A4C68B3747CF4CF9FDD7F",
+            "name": "随心壁纸",
+            "type": "e",
+            "version": "1.2.2", 
+            "timestamp": 1687784779
+        }, 
+        {
+            "author": "Michikora",
+            "description": "A simple Colors viewer with python3.",
+            "id": "98E708098AD643A4954D8451244D92AD",
+            "name": "ColorS",
+            "type": "python",
+            "version": "1.0.7", 
+            "timestamp": 1566437100
+        },
+        {
+            "author": "magicdmer",
+            "description": "一个简单的记事本",
+            "id": "14B0EBB2FE874B0DB07400486FE68F61",
+            "name": "随心记",
+            "type": "c++",
+            "version": "1.0.0", 
+            "timestamp": 1660362240
+        },
+        {
+            "author": "cmaybon",
+            "description": "Ctrl+F for your entire screen.",
+            "id": "DE23F6BA808C434DBF61F2733C2A2297",
+            "name": "FindText",
+            "type": "python",
+            "version": "1.1.0", 
+            "timestamp": 1659837540
+        },
+        {
+            "author": "panda",
+            "description": "search ip with python3.",
+            "id": "DF1DFF3CD1A747CAA990416AEC16621E",
+            "name": "ipsearch",
+            "type": "python",
+            "version": "1.0.2", 
+            "timestamp": 1662796106
+        },
+        {
+            "author": "magicdmer",
+            "description": "用来对进程列表进行查看和关闭操作.",
+            "id": "C1E188526B6E48579A3B92E96A478EFD",
+            "name": "ProcessManager",
+            "type": "python",
+            "version": "1.0.0", 
+            "timestamp": 1578631020
+        },
+        {
+            "author": "RomanKornev",
+            "description": "Advanced calculator with formatting and autocomplete",
+            "id": "a246dac93d45486f96b985669557846c",
+            "name": "PythonCalculator",
+            "type": "python",
+            "version": "1.1.1", 
+            "platforms": ["win32", "linux"],
+            "timestamp": 1566037800
+        },
+        {
+            "author": "JingQiSu",
+            "description": "A simple recalling app",
+            "id": "97303f6f2b70e5a965c8445f456920d3",
+            "name": "Recall",
+            "type": "python",
+            "version": "1.0.0", 
+            "timestamp": 1566054960
+        },
+        {
+            "author": "panda",
+            "description": "switchwindows with python3.",
+            "id": "8BF2E3BFC25E47E6B912EFB289634D12",
+            "name": "SwitchWindows",
+            "type": "python",
+            "version": "1.1.0", 
+            "timestamp": 1578301380
+        },
+        {
+            "author": "Edris Tavoosi",
+            "description": "Displays basic information about memory, cpu, disk, battery and more.",
+            "id": "AAD2C231084D6632B66FE0C79D62C666",
+            "name": "SystemStats",
+            "type": "python",
+            "version": "1.1.1", 
+            "timestamp": 1661306400
+        },
+        {
+            "author": "magicdmer",
+            "description": "ico和png图片互转",
+            "id": "8B3C65CDD23444DAADC937276C5A0EBA",
+            "name": "图片格式转换",
+            "type": "python",
+            "version": "1.2.0", 
+            "timestamp": 1662471195
+        },
+        {
+            "author": "magicdmer",
+            "description": "生成时间戳，转换时间戳",
+            "id": "82B3B9BC945346A3938D6095DAFFF432",
+            "name": "时间戳",
+            "type": "python",
+            "version": "1.1.1", 
+            "platforms": ["win32", "linux"],
+            "update": "添加指定时间转时间戳的功能，默认回车模式",
+            "timestamp": 1661953723
+        },
+        {
+            "author": "magicdmer",
+            "description": "磁力搜索",
+            "id": "B04965E6A9BB591F8F8A1ADCBAC8DC39",
+            "name": "磁力搜索",
+            "type": "python",
+            "version": "1.3.8", 
+            "platforms": ["win32", "linux"],
+            "timestamp": 1761317047
+        },
+        {
+            "author": "Michikora",
+            "description": "一个简单的steam快捷启动",
+            "id": "564F9E5A568F446AA8A7F51C76E712A4",
+            "name": "SteamLAUNCHER",
+            "type": "python",
+            "version": "1.1.6", 
+            "timestamp": 1566048960
+        },
+        {
+            "author": "Wayne Custaf Laqinoa Ferdon",
+            "description": "从PATH环境变量包含的文件夹中搜索文件",
+            "id": "FBCFED0795A937344D76D787F9D2CFC5",
+            "name": "Where",
+            "type": "python",
+            "version": "1.0.0", 
+            "timestamp": 1661266860
+        }, 
+        {
+            "author": "zsxeee",
+            "description": "生成Guid",
+            "id": "98451A7B5C764F6A9A3814EF7E4AFEEC",
+            "name": "生成Guid",
+            "type": "python",
+            "version": "1.0.0",
+            "platforms": ["win32", "linux"],
+            "timestamp": 1780236415
+        }
+    ],
+    "version": "2.0.2.0"
+}
