@@ -4,7 +4,7 @@
 
 **plugin**:  插件目录，格式为 `.plugin`  ，其实就是 zip 格式改了后缀，具体可以看压缩包自带的文档
 
-**plugin-sources**:  这个里面是插件源码，主要是c++和易语言的，因为python本身就是源码，可以解压看
+**sources/** 按平台存放插件源码。现有的 C++ 工程和易语言源码在 [win32/](sources/win32/)。后续 Linux 专用插件放在 `sources/linux/`，共用一套源码的跨平台插件放在 `sources/cross-platform/`。Python 插件的源码也可以解压对应的 `.plugin` 包查看。
 
 **skills/** 收录两套插件编写 Skill，包含开发说明、模板和本地测试脚本。
 
