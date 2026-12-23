@@ -1,0 +1,14 @@
+{
+  "ID": "REPLACE_WITH_32_HEX_UPPERCASE_ID",
+  "Keyword": "demo",
+  "Name": "Demo Native Plugin",
+  "Description": "Demo EasyGo C++ plugin",
+  "Author": "yourname",
+  "Version": "1.0.0",
+  "PluginType": "c++",
+  "PluginMode": "EnterMode",
+  "IconPath": "img/app.png",
+  "Platforms": ["win32", "linux"],
+  "ExeName": "easygo_demo",
+  "CfgPath": "setting.json"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "EasyGo C++ 插件"
+  short_description: "创建跨平台 EasyGo 原生插件"
+  default_prompt: "使用 $easygo-cpp-plugin 创建或修改一个跨平台 EasyGo C++ 插件。"

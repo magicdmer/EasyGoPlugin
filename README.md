@@ -6,7 +6,10 @@
 
 **plugin-sources**:  这个里面是插件源码，主要是c++和易语言的，因为python本身就是源码，可以解压看
 
+**skills/** 收录两套插件编写 Skill，包含开发说明、模板和本地测试脚本。
 
+- [编写 EasyGo C++ 插件](skills/easygo-cpp-plugin/SKILL.md)
+- [编写 EasyGo Python 插件](skills/easygo-python-plugin/SKILL.md)
 
 ## 注意事项
 你可以fork或者参考该工程结构，弄一个自己的插件仓库，供自己使用

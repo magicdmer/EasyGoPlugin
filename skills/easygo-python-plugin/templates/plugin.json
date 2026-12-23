@@ -1,0 +1,13 @@
+{
+  "ID": "REPLACE_WITH_32_CHAR_UPPER_HEX_GUID",
+  "Keyword": "kw",
+  "Name": "My Plugin",
+  "Description": "What this plugin does",
+  "Author": "yourname",
+  "Version": "1.0.0",
+  "PluginType": "python",
+  "PluginMode": "EnterMode",
+  "IconPath": "img/app.png",
+  "Platforms": ["win32", "linux"],
+  "ExeName": "main.py"
+}
