@@ -1,5 +1,5 @@
 {
-    "count": 24,
+    "count": 23,
     "plugins": [
         {
             "author": "magicdmer",
@@ -20,15 +20,6 @@
             "version": "1.0.3",
             "min_require": "1.9.6",
             "timestamp": 1667112247
-        },
-		{
-            "author": "magicdmer",
-            "description": "查询城市天气，支持中英文输入",
-            "id": "b21a07988beb11e89b2ce4a47160ab6b",
-            "name": "Mine Weather",
-            "type": "python",
-            "version": "1.2.1", 
-            "timestamp": 1664701242
         },
         {
             "author": "magicdmer",
