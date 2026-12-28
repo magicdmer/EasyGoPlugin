@@ -1,5 +1,7 @@
 # EasyGo 插件仓库
 
+EasyGo 是一款支持 Windows 和 Linux 的快捷启动工具。本仓库收录 EasyGo 的插件安装包、部分插件源码和开发资料。下载主程序和了解使用方法，请访问 [EasyGo 主仓库](https://github.com/magicdmer/EasyGo)。
+
 ## 工程结构
 
 **plugin**:  插件目录，格式为 `.plugin`  ，其实就是 zip 格式改了后缀，具体可以看压缩包自带的文档
