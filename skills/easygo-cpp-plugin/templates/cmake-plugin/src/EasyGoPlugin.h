@@ -45,7 +45,7 @@ struct Result
 	Action action;
 };
 
-// EasyGo 2.0.3 sends both Query and GetContextMenu as GBK.
+// EasyGo sends both Query and GetContextMenu as GBK.
 inline std::string decodeInput(const char *text)
 {
 	if (!text || !*text)

@@ -14,7 +14,7 @@ C ABI 解析导出函数。新插件优先用 `templates/cmake-plugin/` 作为�
 
 ## 独立开发与验证
 
-基于 EasyGo 2.0.3。只需本技能、CMake 3.20+、C++17 工具链和测试用 Python。Linux 需要支持 GBK 的 iconv（常见 glibc 已提供），Windows 用系统 API。无需 EasyGo 源码、Qt SDK、宿主导入库或联网下载 JSON 库。
+只需本技能、CMake 3.20+、C++17 工具链和测试用 Python。Linux 需要支持 GBK 的 iconv（常见 glibc 已提供），Windows 用系统 API。无需 EasyGo 源码、Qt SDK、宿主导入库或联网下载 JSON 库。
 
 脚本使用 Python 3.7+ 标准库。以下命令在技能目录执行，Windows 可将 `python3` 换为 `py -3`。实际开发时可用脚本绝对路径和工作区内的目标目录，避免在技能目录内留下项目。只测试可信插件，会执行初始化、查询和菜单逻辑。
 
@@ -213,7 +213,7 @@ EasyGo 导出函数见 `references/actions-api.md`。
 - 不要使用 `MAX_PATH` 固定数组、`strcpy`、`sprintf`、`PathFileExistsA`、
   `CreateDirectoryA`、`DeleteFileA` 作为跨平台实现。用 `std::string`、
   `std::filesystem::{exists,create_directories,remove}` 和安全复制。
-- EasyGo 2.0.3 对 Query 和 GetContextMenu 的输入均固定使用 GBK，Linux 也一样。先转 UTF-8 再解析；GBK 无法表示的字符可能在宿主侧已丢失。返回值按宿主本地编码读，模板用 `dump(-1, ' ', true)` 输出 ASCII JSON 转义。InitPlugin 的路径和自定义动作参数来自本地编码，不能统一按 GBK 解码。
+- EasyGo 对 Query 和 GetContextMenu 的输入均固定使用 GBK，Linux 也一样。先转 UTF-8 再解析；GBK 无法表示的字符可能在宿主侧已丢失。返回值按宿主本地编码读，模板用 `dump(-1, ' ', true)` 输出 ASCII JSON 转义。InitPlugin 的路径和自定义动作参数来自本地编码，不能统一按 GBK 解码。
 
 ## 模板
 
@@ -246,12 +246,12 @@ EasyGo 导出函数见 `references/actions-api.md`。
 
 本技能可独立使用，无需下载 [EasyGo 源码](https://github.com/magicdmer/EasyGo)。遇到未覆盖的接口、运行结果与预期不符，或需要确认版本兼容性时，按下表查阅相关源码。
 
-以下链接指向本技能适配的 `v2.0.3`。用户使用其他版本时，先切换到对应标签或提交。若说明与目标版本源码冲突，以该版本的实际实现为准。无法访问源码时，继续使用随附的协议、模板和测试脚本，并说明哪些行为尚未确认。
+下表链接指向 EasyGo 的默认分支。排查特定版本或使用新增接口时，查阅目标宿主对应的标签或提交，以该版本的实际实现为准。无法访问源码时，继续使用随附的协议、模板和测试脚本，并说明哪些行为尚未确认。
 
 | 源码 | 查阅内容 |
 | --- | --- |
-| [Plugin.h](https://github.com/magicdmer/EasyGo/blob/v2.0.3/Plugin.h) | 核对 C++ 导出函数签名、调用约定及宿主提供的动作。 |
-| [Plugin.cpp](https://github.com/magicdmer/EasyGo/blob/v2.0.3/Plugin.cpp) | 查看 CPlusPlugin 如何加载动态库、转换编码、分两次读取结果和执行动作。 |
-| [PluginManager.cpp](https://github.com/magicdmer/EasyGo/blob/v2.0.3/PluginManager.cpp) | 排查插件初始化时机、关键词和拖放类型匹配。 |
-| [MainDialog.cpp](https://github.com/magicdmer/EasyGo/blob/v2.0.3/MainDialog.cpp) | 核对查询触发条件、回车行为和窗口交互。 |
-| [QueryTask.cpp](https://github.com/magicdmer/EasyGo/blob/v2.0.3/QueryTask.cpp) | 追踪查询任务在线程中的执行过程。 |
+| [Plugin.h](https://github.com/magicdmer/EasyGo/blob/main/Plugin.h) | 核对 C++ 导出函数签名、调用约定及宿主提供的动作。 |
+| [Plugin.cpp](https://github.com/magicdmer/EasyGo/blob/main/Plugin.cpp) | 查看 CPlusPlugin 如何加载动态库、转换编码、分两次读取结果和执行动作。 |
+| [PluginManager.cpp](https://github.com/magicdmer/EasyGo/blob/main/PluginManager.cpp) | 排查插件初始化时机、关键词和拖放类型匹配。 |
+| [MainDialog.cpp](https://github.com/magicdmer/EasyGo/blob/main/MainDialog.cpp) | 核对查询触发条件、回车行为和窗口交互。 |
+| [QueryTask.cpp](https://github.com/magicdmer/EasyGo/blob/main/QueryTask.cpp) | 追踪查询任务在线程中的执行过程。 |

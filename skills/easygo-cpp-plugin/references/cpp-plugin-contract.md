@@ -164,4 +164,4 @@ extern "C" void CustomAction(char* parameter);
 
 ## 编码注意
 
-EasyGo 2.0.3 对 Query 和 GetContextMenu 的输入均固定使用 GBK，Linux 也一样。先转 UTF-8 再解析；GBK 无法表示的字符可能在宿主侧已丢失。返回值按宿主本地编码读，模板用 `dump(-1, ' ', true)` 输出 ASCII JSON 转义。InitPlugin 的路径和自定义动作参数来自本地编码，不能统一按 GBK 解码。
+EasyGo 对 Query 和 GetContextMenu 的输入均固定使用 GBK，Linux 也一样。先转 UTF-8 再解析；GBK 无法表示的字符可能在宿主侧已丢失。返回值按宿主本地编码读，模板用 `dump(-1, ' ', true)` 输出 ASCII JSON 转义。InitPlugin 的路径和自定义动作参数来自本地编码，不能统一按 GBK 解码。

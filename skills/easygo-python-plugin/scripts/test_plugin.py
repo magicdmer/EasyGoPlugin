@@ -1,4 +1,4 @@
-"""Standalone EasyGo 2.0.3 plugin smoke test. Run only on trusted plugins."""
+"""Standalone EasyGo plugin smoke test. Run only on trusted plugins."""
 import argparse
 import json
 import re

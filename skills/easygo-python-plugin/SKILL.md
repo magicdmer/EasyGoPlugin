@@ -15,7 +15,7 @@ EasyGo 是一个 Qt 启动器（类似 Wox/Flow）。一个 Python 插件就是�
 
 ## 独立开发与验证
 
-本技能包含 EasyGo 2.0.3 的测试基类 `scripts/PythonPlugin.py`。无需下载 EasyGo 源码或安装宿主。
+本技能包含用于本地验证的 EasyGo Python 插件基类 `scripts/PythonPlugin.py`。无需下载 EasyGo 源码或安装宿主。
 
 脚本使用 Python 3.7+ 标准库。以下命令在技能目录执行，Windows 可将 `python3` 换为 `py -3`。实际开发时可用脚本绝对路径和工作区内的目标目录，避免在技能目录内留下项目。只测试可信插件，会执行初始化、查询和菜单逻辑。
 
@@ -281,12 +281,12 @@ EasyGo 安装插件时会检测这个文件并安装依赖。可行时优先用�
 
 本技能可独立使用，无需下载 [EasyGo 源码](https://github.com/magicdmer/EasyGo)。遇到未覆盖的接口、运行结果与预期不符，或需要确认版本兼容性时，按下表查阅相关源码。
 
-以下链接指向本技能适配的 `v2.0.3`。用户使用其他版本时，先切换到对应标签或提交。若说明与目标版本源码冲突，以该版本的实际实现为准。无法访问源码时，继续使用随附的协议、模板和测试脚本，并说明哪些行为尚未确认。
+下表链接指向 EasyGo 的默认分支。排查特定版本或使用新增接口时，查阅目标宿主对应的标签或提交，以该版本的实际实现为准。无法访问源码时，继续使用随附的协议、模板和测试脚本，并说明哪些行为尚未确认。
 
 | 源码 | 查阅内容 |
 | --- | --- |
-| [JsonRPC/PythonPlugin.py](https://github.com/magicdmer/EasyGo/blob/v2.0.3/JsonRPC/PythonPlugin.py) | 核对基类如何分发方法、包装返回值，以及 PythonPluginAPI 如何输出命令。 |
-| [Plugin.cpp](https://github.com/magicdmer/EasyGo/blob/v2.0.3/Plugin.cpp) | 查看 PythonPlugin 如何启动解释器、传递参数、解析标准输出和执行回调。 |
-| [PluginManager.cpp](https://github.com/magicdmer/EasyGo/blob/v2.0.3/PluginManager.cpp) | 排查插件初始化时机、关键词和拖放类型匹配。 |
-| [MainDialog.cpp](https://github.com/magicdmer/EasyGo/blob/v2.0.3/MainDialog.cpp) | 核对查询触发条件、回车行为和窗口交互。 |
-| [QueryTask.cpp](https://github.com/magicdmer/EasyGo/blob/v2.0.3/QueryTask.cpp) | 追踪查询任务在线程中的执行过程。 |
+| [JsonRPC/PythonPlugin.py](https://github.com/magicdmer/EasyGo/blob/main/JsonRPC/PythonPlugin.py) | 核对基类如何分发方法、包装返回值，以及 PythonPluginAPI 如何输出命令。 |
+| [Plugin.cpp](https://github.com/magicdmer/EasyGo/blob/main/Plugin.cpp) | 查看 PythonPlugin 如何启动解释器、传递参数、解析标准输出和执行回调。 |
+| [PluginManager.cpp](https://github.com/magicdmer/EasyGo/blob/main/PluginManager.cpp) | 排查插件初始化时机、关键词和拖放类型匹配。 |
+| [MainDialog.cpp](https://github.com/magicdmer/EasyGo/blob/main/MainDialog.cpp) | 核对查询触发条件、回车行为和窗口交互。 |
+| [QueryTask.cpp](https://github.com/magicdmer/EasyGo/blob/main/QueryTask.cpp) | 追踪查询任务在线程中的执行过程。 |
